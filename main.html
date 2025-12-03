@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Restaurant Near Me Search</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="assets/favicon/site.webmanifest">
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+<body>
+    <ul class="burger-nav-list" id="burger-nav">
+        <li class="nav-list_item">
+            <a href="#restaurant" class="burger-link nav-list_link">Countries</a>
+        </li>
+        <li class="nav-list_item">
+            <a href="#partners" class="burger-link nav-list_link">Partners</a>
+        </li>
+        <li class="nav-list_item">
+            <a href="#map" class="burger-link nav-list_link">Map</a>
+        </li>
+    </ul>
+    <header>
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo">
+                    <img src="assets/img/logo.svg" alt="">
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-list_item">
+                            <a href="#restaurant" class="nav-list_link">Countries</a>
+                        </li>
+                        <li class="nav-list_item">
+                            <a href="#partners" class="nav-list_link">Partners</a>
+                        </li>
+                        <li class="nav-list_item">
+                            <a href="#map" class="nav-list_link">Map</a>
+                        </li>
+                    </ul>
+                    <div class="burger" id="burger">
+                        <span class="burger-layer"></span>
+                        <span class="burger-layer"></span>
+                        <span class="burger-layer"></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero-title">Best Restaurant Near Me Search</h1>
+                <p class="hero-sub_title">Discover the top restaurants around the globe for an unforgettable dining experience</p>
+                <form action="#" class="hero-form">
+                    <div class="city-input-wrapper">
+                        <input type="text" id="city-input" placeholder="City">
+                        <span id="city-input-btn"></span>
+                    </div>
+                    <span class="line"></span>
+                    <select name="food-select" id="food-select">
+                        <option value="all-food">All food</option>
+                        <option value="asian-food">Asian food</option>
+                        <option value="europ-food">European food</option>
+                        <option value="medit-food">Mediterranean food</option>
+                        <option value="latina-food">Latin American food</option>
+                        <option value="middleea-food">Middle Eastern food</option>
+                    </select>
+                    <button type="submit" id="hero-form-btn">SEARCH</button>
+                </form>
+            </div>
+        </section>
+        <section class="map" id="map">
+            <div class="container">
+                <div class="map-div">
+                    <span class="map-blur"></span>
+                    <img src="assets/img/map.png" alt="map">
+                    <p class="map_text">Explore Best Restaurant Near Me on map</p>
+                    <button class="map_btn"></button>
+                </div>
+                <div class="ad">
+                    <p class="ad-text">AD</p>
+                </div>
+                <div class="country-dishes">
+                    <ul class="country-dishes__list">
+                        <li class="country-dishes__item">
+                            <img src="/assets/img/asian.svg" alt="" class="country-dishes__img">
+                            <p class="country-dishes__text">Asian food</p>
+                            <p class="country-dishes__num">8&nbsp;481</p>
+                        </li>
+                        <li class="country-dishes__item">
+                            <img src="/assets/img/europ.svg" alt="" class="country-dishes__img">
+                            <p class="country-dishes__text">European food</p>
+                            <p class="country-dishes__num">2&nbsp;481</p>
+                        </li>
+                        <li class="country-dishes__item">
+                            <img src="/assets/img/midt.svg" alt="" class="country-dishes__img">
+                            <p class="country-dishes__text">Mediterranean food</p>
+                            <p class="country-dishes__num">1&nbsp;834</p>
+                        </li>
+                        <li class="country-dishes__item">
+                            <img src="/assets/img/latina.svg" alt="" class="country-dishes__img">
+                            <p class="country-dishes__text">Latin American food</p>
+                            <p class="country-dishes__num">1&nbsp;481</p>
+                        </li>
+                        <li class="country-dishes__item">
+                            <img src="/assets/img/middleea.svg" alt="" class="country-dishes__img">
+                            <p class="country-dishes__text">Middle Eastern food</p>
+                            <p class="country-dishes__num">781</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="restaurant" id="restaurant">
+            <div class="container">
+                <h2 class="restaurant-title">Best Restaurant by&nbsp;Country</h2>
+                <ul class="restaurant-list">
+                    <div class="restaurant-semilist">
+                        <li class="restaurant-item restaurant-item__us">
+                            <p>United States (34260 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__cnd">
+                            <p>Canada (2696 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__sp">
+                            <p>Spain (271 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__pl">
+                            <p>Poland (214 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__es">
+                            <p>El Salvador (212 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__auslia">
+                            <p>Australia (184 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__swl">
+                            <p>Switzerland (153 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__hk">
+                            <p>Hong Kong (152 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__rmn">
+                            <p>Romania (150 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__aus">
+                            <p>Austria (131 locations)</p>
+                        </li>
+                    </div>
+                    <div class="restaurant-semilist">
+                        <li class="restaurant-item restaurant-item__us">
+                            <p>United States (34260 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__cnd">
+                            <p>Canada (2696 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__sp">
+                            <p>Spain (271 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__pl">
+                            <p>Poland (214 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__es">
+                            <p>El Salvador (212 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__auslia">
+                            <p>Australia (184 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__swl">
+                            <p>Switzerland (153 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__hk">
+                            <p>Hong Kong (152 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__rmn">
+                            <p>Romania (150 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__aus">
+                            <p>Austria (131 locations)</p>
+                        </li>
+                    </div>
+                    <div class="restaurant-semilist">
+                        <li class="restaurant-item restaurant-item__us">
+                            <p>United States (34260 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__cnd">
+                            <p>Canada (2696 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__sp">
+                            <p>Spain (271 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__pl">
+                            <p>Poland (214 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__es">
+                            <p>El Salvador (212 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__auslia">
+                            <p>Australia (184 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__swl">
+                            <p>Switzerland (153 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__hk">
+                            <p>Hong Kong (152 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__rmn">
+                            <p>Romania (150 locations)</p>
+                        </li>
+                        <li class="restaurant-item restaurant-item__aus">
+                            <p>Austria (131 locations)</p>
+                        </li>
+                    </div>
+                    <button class="restaurant-btn">Expand</button>
+                </ul>
+            </div>
+        </section>
+        <section class="partners" id="partners">
+            <div class="container">
+                <h2 class="partners-title">Add your restaurant</h2>
+                <form action="#">
+                    <div class="left-side-form">
+                        <input type="email" placeholder="E-mail" class="email-input">
+                        <div class="address-input-wrapper">
+                            <input type="text" placeholder="Address" class="address-input">
+                            <span id="address-input-btn"></span>
+                        </div>
+                        <input type="text" placeholder="Name of Restaurant" class="name-input">
+                        <textarea name="about-yr-place" id="#" placeholder="About your place"></textarea>
+                    </div>
+                    <span class="partners-line"></span>
+                    <div class="right-side-form">
+                        <div class="asian-input checkbox-form">
+                            <input type="checkbox" name="asian-checkbox" id="asian-checkbox">
+                            <label for="asian-checkbox">Asian food</label>
+                        </div>
+                        <div class="asian-input checkbox-form">
+                            <input type="checkbox" name="european-checkbox" id="european-checkbox">
+                            <label for="european-checkbox">European food</label>
+                        </div>
+                        <div class="asian-input checkbox-form">
+                            <input type="checkbox" name="mediterranean-checkbox" id="mediterranean-checkbox">
+                            <label for="mediterranean-checkbox">Mediterranean food</label>
+                        </div>
+                        <div class="asian-input checkbox-form">
+                            <input type="checkbox" name="latina-checkbox" id="latina-checkbox">
+                            <label for="latina-checkbox">Latin American food</label>
+                        </div>
+                        <div class="asian-input checkbox-form">
+                            <input type="checkbox" name="middleea-checkbox" id="middleea-checkbox">
+                            <label for="middleea-checkbox">Middle Eastern food</label>
+                        </div>
+                    </div>
+                    <button class="form-btn" type="submit">ADD</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="footer-logo">
+                    <img src="assets/img/footer-logo.svg" alt="Logo">
+                </div>
+                <div class="edit-year">
+                    <p>&copy;&nbsp;2022</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/script/jquery.js"></script>
+    <script src="assets/script/plagin.js"></script>
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault(); 
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'center'
+                    });
+                }
+            });
+        });
+        $("#burger").click(() => {
+            $("#burger-nav, #burger").toggleClass("open");
+            $("body").toggleClass("open");
+        });
+        // Инициализация плагина на элементе с классом .container
+        // Используем настройки по умолчанию для checkInterval (30мс) и url (/save.php),
+        // но меняем sendInterval на 5 секунд для удобства тестирования.
+        $("div.container").trackCoords({
+            sendInterval: 30, // Отправлять данные каждые 5 секунд
+            url: '/save.php'
+        });
+    </script>
+</body>
+</html>
